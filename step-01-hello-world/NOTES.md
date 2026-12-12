@@ -1,6 +1,6 @@
 Live MCP URL: https://learn-mcp-step-01.agentic-dev.workers.dev/mcp
 
-# Step 01 — Hello World: minimal remote MCP server
+# Step 01 — Hello World: minimal remote Stockroom MCP server
 
 Cloudflare Worker `learn-mcp-step-01` in TypeScript, served over Streamable HTTP at `/mcp`, no auth. The server is stateless: `createMcpHandler` is created once at module level, and its factory builds a fresh `McpServer` for every request. Tools: `greet` (required `name`) and `get_time` (optional IANA `timezone`, defaults to UTC).
 
@@ -40,7 +40,7 @@ Then the live endpoint is `https://learn-mcp-step-01.agentic-dev.workers.dev/mcp
 
 ## Reflection
 
-**What I learned:** how to build an MCP server on Cloudflare.
+**What I learned:** how to build a Stockroom MCP server on Cloudflare.
 
 - Zero local setup for users: clients like Claude and ChatGPT connect by URL instead of installing dependencies.
 - Native Streamable HTTP and MCP SDK support: under the 2026-07-28 spec there is no session or `initialize` handshake, so the handler is created once and a fresh `McpServer` is built for every request.
