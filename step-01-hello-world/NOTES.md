@@ -54,4 +54,6 @@ Then the live endpoint is `https://learn-mcp-step-01.agentic-dev.workers.dev/mcp
 
 ## Practice
 
-Practice:
+Practice: 1 C, 2 D, 3 A, 4 C, 5 A, 6 C, 7 B, 8 A, 9 D, 10 C
+
+Marked: 7/10. Missed Q1 (correct B), Q8 (correct D), Q9 (correct B).
