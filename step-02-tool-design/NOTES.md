@@ -41,3 +41,40 @@ registered by the server, so it does not affect the running Worker.
 In short, the good tool removes ambiguity at every step the model touches
 (name, description, schema, result), so it is selected for the right request
 and called with the right arguments more often.
+
+
+## Reflection
+
+- **What I learned:** How to design MCP tools so the model chooses and calls
+  them correctly: clear names and descriptions, tight Zod input schemas,
+  structured output with a short text summary, and annotations
+  (`readOnlyHint: true` for read tools, `destructiveHint: true` and
+  `readOnlyHint: false` for `delete_note` so the host can ask before calling it).
+  I also learned why notes must live in an external shared store such as
+  Cloudflare Workers KV (or D1/Durable Objects): every copy of the Worker reads
+  and writes the same data in one central place instead of keeping state in
+  Worker memory.
+- **What was hard and how I got past it:** Understanding Worker statelessness
+  and making the tool names, descriptions and schemas clear enough that the
+  model picks the right notes tool. I got past it by testing the deployed
+  server in Claude and ChatGPT and reading the tool errors carefully.
+- **What I will learn next on my own:** How to expose the notes as MCP
+  resources and prompts in step 03.
+
+
+## Answer
+1:A  
+2:B  
+3:C  
+4:D  
+5:A
+6:B  
+7:A  
+8:A  
+9:C  
+10:A; Ans:D  
+11:c  
+12:b  
+13: d  
+14:A  
+15:A  ans B
